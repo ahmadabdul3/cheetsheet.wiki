@@ -1,4 +1,5 @@
 Welcome to the cheetsheet wiki!
+---
 
 heres a quick cheat for sql joins:
 ---
