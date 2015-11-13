@@ -4,7 +4,7 @@ Welcome to the cheetsheet wiki!
 heres a quick cheat for sql joins:
 -
 
-src=http://forums.phpfreaks.com/topic/258881-when-is-a-left-table-left-and-a-right-table-right/
+src = http://forums.phpfreaks.com/topic/258881-when-is-a-left-table-left-and-a-right-table-right/
 
 It's their position relative to the JOIN.
 
