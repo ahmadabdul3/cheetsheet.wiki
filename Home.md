@@ -25,6 +25,6 @@ There's also a  CROSS JOIN where all the rows from both tables are kept.  There'
 ---
 
 something else
----
+-
 
 adsfasdf
