@@ -23,3 +23,8 @@ For a RIGHT join then all the rows from the RIGHT table (tableB) are returned.  
 There's also a  CROSS JOIN where all the rows from both tables are kept.  There's no condition for this type of join, each row from tableA is matched up to all rows in table B.
 
 ---
+
+something else
+---
+
+adsfasdf
